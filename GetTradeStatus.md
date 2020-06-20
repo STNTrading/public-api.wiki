@@ -23,3 +23,11 @@
   "error": "No trade found for the 'id' field provided."
 }
 ```
+
+### Status Codes
+- `0`: Ready to be sent
+- `1`: Sent
+- `2`: Completed
+- `3`: Confirm pending
+- `15`: Cancelled after sending
+- `20`: Sending failed
