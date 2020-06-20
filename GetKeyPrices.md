@@ -1,4 +1,4 @@
-#  IGetKeyPricing
+#  GetKeyPrices
 ```GET https://api.stntrading.eu/GetKeyPrices/v1?apikey={apikey}```
 
 ## Example Response
