@@ -1,4 +1,4 @@
-#  GetKeyStock
+#  GetUserDetails
 ```GET https://api.stntrading.eu/GetUserDetails/v1?apikey={apikey}&steamid={steamid}```
 
 ## Example Response
