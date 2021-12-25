@@ -27,7 +27,7 @@
 ```
 
 ### Notes
-`canBuy` - Amount of TF2 keys we can buy in a single trade
-`canSell` - Amount of TF2 keys we can sell in a single trade
-`stockLevel` - Our current stock of TF2 keys
-`stockLimit` - Our maximum stock for TF2 keys
+- `canBuy` - Amount of TF2 keys we can buy in a single trade
+- `canSell` - Amount of TF2 keys we can sell in a single trade
+- `stockLevel` - Our current stock of TF2 keys
+- `stockLimit` - Our maximum stock for TF2 keys
