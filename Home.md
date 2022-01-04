@@ -1,6 +1,6 @@
 Welcome to the STN.Trading Web API documentation!
 
-API Endpoints
+## API Endpoints
 * [GetKeyPrices](https://github.com/STNTrading/public-api/wiki/GetKeyPrices)
 * [GetKeyStock](https://github.com/STNTrading/public-api/wiki/GetKeyStock)
 * [RequestKeyTrade](https://github.com/STNTrading/public-api/wiki/RequestKeyTrade)
@@ -9,7 +9,8 @@ API Endpoints
 
 Got a suggestion for another endpoint? Open an [issue](https://github.com/STNTrading/public-api/issues/new)!
 
-Client Libraries (unoffical)
+
+## Client Libraries (unoffical)
 * [Python](https://github.com/offish/py-stntrading)
 
 Want to get your client library added aswell? Open an [issue](https://github.com/STNTrading/public-api/issues/new)!
