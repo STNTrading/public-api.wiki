@@ -1,4 +1,4 @@
-#  GetKeyPrices
+#  GetSchema
 ```GET https://api.stntrading.eu/GetSchema/v1?apikey={apikey}```
 - `type`: Optional Parameter for requesting only items of a certain category, such as `Currency`, `Items`, `Hats`, ...
 
