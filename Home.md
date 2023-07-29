@@ -6,6 +6,7 @@ Welcome to the STN.Trading Web API documentation!
 * [RequestKeyTrade](https://github.com/STNTrading/public-api/wiki/RequestKeyTrade)
 * [GetTradeStatus](https://github.com/STNTrading/public-api/wiki/GetTradeStatus)
 * [GetUserDetails](https://github.com/STNTrading/public-api/wiki/GetUserDetails)
+* [RequestItemTrade](https://github.com/STNTrading/public-api/wiki/RequestItemTrade)
 
 Got a suggestion for another endpoint? Open an [issue](https://github.com/STNTrading/public-api/issues/new)!
 
